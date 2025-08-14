@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[tool.poetry]
+version = "0.1.0"
+name = "ddpm-from-scratch"
+description = "Python & Pytorch implementation of Denoising Diffusion Probabilistic Models, from scratch"
+authors = ["Alberto Parravicini <alberto.parravicini@polimi.it>"]
+readme = "README.md"
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = ">=3.9,<4.0"
+black = "^22.8"
+isort = "^5"
+spyder-kernels = ">2.3.0, < 2.4.0"
+imageio = "^2.23"
+torch = ">=2"
+segretini_matplottini = { git = "https://github.com/AlbertoParravicini/segretini-matplottini" }
+torchvision = ">=0.15"
+tqdm = "^4.64.1"
+einops = "^0.6.0"
+mypy = "^1.2.0"
+pandas-stubs = "^2.0.0.230412"
+types-tqdm = "^4.65.0.1"
+jaxtyping = "^0.2.15"
+flake8 = "^6.0.0"
+
+[tool.setuptools]
+packages = ["ddpm_from_scratch"]
+
+[tool.black]
+line-length = 119
+target-version = ["py39"]
